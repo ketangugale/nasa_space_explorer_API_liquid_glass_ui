@@ -1,16 +1,28 @@
-# nasa_space_explorer
+# NASA Space Explorer – Flutter Application
+## Overview
 
-A new Flutter project.
+NASA Space Explorer is a Flutter-based mobile application that displays high-quality astronomical images and related information using NASA’s Astronomy Picture of the Day (APOD) API. The app features a modern glassmorphism UI and gesture-based navigation to deliver a smooth, immersive space-themed experience.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+Fetches random space images and metadata using NASA APOD REST API
 
-A few resources to get you started if this is your first Flutter project:
+Swipe-based interaction to load new content
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Glassmorphism (liquid glass) user interface
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Asynchronous API handling with proper loading and error states
+
+Clean and modular Flutter project structure
+
+## Tech Stack
+
+Framework: Flutter
+
+Language: Dart
+
+API: NASA Astronomy Picture of the Day (APOD)
+
+Architecture: Feature-based modular structure
+
+UI Design: Glassmorphism with custom widgets
