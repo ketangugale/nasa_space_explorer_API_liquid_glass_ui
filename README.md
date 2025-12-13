@@ -26,3 +26,6 @@ API: NASA Astronomy Picture of the Day (APOD)
 Architecture: Feature-based modular structure
 
 UI Design: Glassmorphism with custom widgets
+
+## Screenshot
+![UI](screenshot/nasaui.png)
